@@ -1,4 +1,4 @@
-# 🚀 Predictra - Intelligent Data Analysis Platfor
+# 🚀 Predictra - Intelligent Data Analysis Platform
 
 Predictra is a full-stack web application that enables users to upload CSV datasets, perform AI-powered predictive analytics, and explore data through interactive visualizations and machine learning models.
 
